@@ -19,7 +19,7 @@
     "fetch": "^1.1.0",
     "jsonwebtoken": "^8.5.1",
     "node-fetch": "^2.6.0",
-    "nodemon": "^2.0.4",
+    "nodemon": "^3.1.14",
     "pg": "^8.3.0",
     "react": "^16.13.1",
     "react-dom": "^16.13.1",
@@ -36,8 +36,8 @@
     "babel-loader": "^8.1.0",
     "css-loader": "^4.2.1",
     "style-loader": "^1.2.1",
-    "webpack": "^4.44.1",
+    "webpack": "^5.108.4",
     "webpack-cli": "^3.3.12",
-    "webpack-dev-server": "^3.11.0"
+    "webpack-dev-server": "^6.0.0"
   }
 }
